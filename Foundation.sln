@@ -1,0 +1,98 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2013
+VisualStudioVersion = 12.0.31101.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Login", "Login", "{F67A5130-58E1-409F-828B-44511A13E691}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Login.View", "Login\Login.View\Login.View.csproj", "{908FAD17-8834-440C-8179-39E9A1B1C2FA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Configuration", "Configuration", "{BD8CC652-E480-4931-B7C1-7F4625EADFE6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApplicationConfiguration", "Configuration\Configuration\ApplicationConfiguration.csproj", "{9629A92E-12D9-4154-B822-C9869DE3269E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{09103F3F-88EE-429E-B11B-0BAFE961A5FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApplicationInfrastructure", "Infrastructure\ApplicationInfrastructure\ApplicationInfrastructure.csproj", "{706A957A-A0AD-4A65-A79E-706618DFFF76}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Dominio", "Dominio", "{817099F2-F0C0-4C43-924C-D4B202430E0B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dominio.Funcacao.Entidades", "..\Dominio\Entidades\Dominio.Funcacao.Entidades\Dominio.Funcacao.Entidades.csproj", "{DE47DBFF-1FC2-4E3C-B412-96B8D9A23613}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Login.Presenter", "Login\Login.Presenter\Login.Presenter.csproj", "{DB32B477-87BF-481F-B9C4-7C08765B07FE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Login.Interface", "Login\Login.Interface\Login.Interface.csproj", "{49C5413D-588A-4999-B161-46C935077CF5}"
+EndProject
+Global
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 7
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://livetecnologia.visualstudio.com/defaultcollection
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = Configuration\\Configuration\\ApplicationConfiguration.csproj
+		SccProjectTopLevelParentUniqueName1 = Foundation.sln
+		SccProjectName1 = Configuration/Configuration
+		SccLocalPath1 = Configuration\\Configuration
+		SccProjectUniqueName2 = Infrastructure\\ApplicationInfrastructure\\ApplicationInfrastructure.csproj
+		SccProjectTopLevelParentUniqueName2 = Foundation.sln
+		SccProjectName2 = Infrastructure/ApplicationInfrastructure
+		SccLocalPath2 = Infrastructure\\ApplicationInfrastructure
+		SccProjectUniqueName3 = Login\\Login.View\\Login.View.csproj
+		SccProjectTopLevelParentUniqueName3 = Foundation.sln
+		SccProjectName3 = Login/Login.View
+		SccLocalPath3 = Login\\Login.View
+		SccProjectUniqueName4 = ..\\Dominio\\Entidades\\Dominio.Funcacao.Entidades\\Dominio.Funcacao.Entidades.csproj
+		SccProjectTopLevelParentUniqueName4 = Foundation.sln
+		SccProjectName4 = ../Dominio/Entidades/Dominio.Funcacao.Entidades
+		SccLocalPath4 = ..\\Dominio\\Entidades\\Dominio.Funcacao.Entidades
+		SccProjectUniqueName5 = Login\\Login.Presenter\\Login.Presenter.csproj
+		SccProjectTopLevelParentUniqueName5 = Foundation.sln
+		SccProjectName5 = Login/Login.Presenter
+		SccLocalPath5 = Login\\Login.Presenter
+		SccProjectUniqueName6 = Login\\Login.Interface\\Login.Interface.csproj
+		SccProjectTopLevelParentUniqueName6 = Foundation.sln
+		SccProjectName6 = Login/Login.Interface
+		SccLocalPath6 = Login\\Login.Interface
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{908FAD17-8834-440C-8179-39E9A1B1C2FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{908FAD17-8834-440C-8179-39E9A1B1C2FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{908FAD17-8834-440C-8179-39E9A1B1C2FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{908FAD17-8834-440C-8179-39E9A1B1C2FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9629A92E-12D9-4154-B822-C9869DE3269E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9629A92E-12D9-4154-B822-C9869DE3269E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9629A92E-12D9-4154-B822-C9869DE3269E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9629A92E-12D9-4154-B822-C9869DE3269E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{706A957A-A0AD-4A65-A79E-706618DFFF76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{706A957A-A0AD-4A65-A79E-706618DFFF76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{706A957A-A0AD-4A65-A79E-706618DFFF76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{706A957A-A0AD-4A65-A79E-706618DFFF76}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE47DBFF-1FC2-4E3C-B412-96B8D9A23613}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE47DBFF-1FC2-4E3C-B412-96B8D9A23613}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE47DBFF-1FC2-4E3C-B412-96B8D9A23613}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE47DBFF-1FC2-4E3C-B412-96B8D9A23613}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB32B477-87BF-481F-B9C4-7C08765B07FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB32B477-87BF-481F-B9C4-7C08765B07FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB32B477-87BF-481F-B9C4-7C08765B07FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB32B477-87BF-481F-B9C4-7C08765B07FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49C5413D-588A-4999-B161-46C935077CF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49C5413D-588A-4999-B161-46C935077CF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49C5413D-588A-4999-B161-46C935077CF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49C5413D-588A-4999-B161-46C935077CF5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{908FAD17-8834-440C-8179-39E9A1B1C2FA} = {F67A5130-58E1-409F-828B-44511A13E691}
+		{9629A92E-12D9-4154-B822-C9869DE3269E} = {BD8CC652-E480-4931-B7C1-7F4625EADFE6}
+		{706A957A-A0AD-4A65-A79E-706618DFFF76} = {09103F3F-88EE-429E-B11B-0BAFE961A5FD}
+		{DE47DBFF-1FC2-4E3C-B412-96B8D9A23613} = {817099F2-F0C0-4C43-924C-D4B202430E0B}
+		{DB32B477-87BF-481F-B9C4-7C08765B07FE} = {F67A5130-58E1-409F-828B-44511A13E691}
+		{49C5413D-588A-4999-B161-46C935077CF5} = {F67A5130-58E1-409F-828B-44511A13E691}
+	EndGlobalSection
+EndGlobal
