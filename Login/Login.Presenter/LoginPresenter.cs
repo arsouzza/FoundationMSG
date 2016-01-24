@@ -1,15 +1,15 @@
 ﻿using ApplicationConfiguration;
 using ApplicationInfrastructure;
 using Dominio.Funcacao.Entidades;
-using Login.Interface;
+
 
 namespace Login.Controller
 {
-    public class LoginPresenter : AbstractPresenter<ILoginView>
+    public class LoginPresenter : AbstractPresenter<Interface.ILoginView>
     {
         #region Construtores
 
-        public LoginPresenter(ILoginView pView)
+        public LoginPresenter(Interface.ILoginView pView)
         {
             _view = pView;
             _view.Autenticar += ViewAutenticar;
@@ -20,7 +20,7 @@ namespace Login.Controller
 
         #region Variáveis
 
-        private readonly ILoginView _view;
+        private readonly Interface.ILoginView _view;
         private Usuario _usuario;
 
         #endregion Variáveis
