@@ -47,6 +47,7 @@
             // 
             // txtUsername
             // 
+            this.txtUsername.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.txtUsername.Location = new System.Drawing.Point(119, 82);
             this.txtUsername.Name = "txtUsername";
             this.txtUsername.Size = new System.Drawing.Size(148, 20);
@@ -72,6 +73,7 @@
             // 
             // txtPassword
             // 
+            this.txtPassword.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.txtPassword.Location = new System.Drawing.Point(119, 111);
             this.txtPassword.Name = "txtPassword";
             this.txtPassword.PasswordChar = '*';

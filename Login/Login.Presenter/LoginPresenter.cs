@@ -52,7 +52,7 @@ namespace Login.Controller
         private void ViewAutenticar()
         {
             var usuario = ObterUsuario();
-            if (usuario.Username != "msg" || usuario.Password != "msg" || !usuario.Ativo) return;
+            if (usuario.Username != "MSG" || usuario.Password != "MSG" || !usuario.Ativo) return;
 
             _usuario = usuario;
         }
