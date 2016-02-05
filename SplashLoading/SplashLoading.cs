@@ -9,72 +9,76 @@ namespace SplashLoading
         {
             InitializeComponent();
         }
+        private Label _label1;
+        private PictureBox _pictureBox1;
+        //Delegate usado para fechar o form que está em thread
+        private delegate void DelegateFechar();
 
-        private ProgressBar progressBar1;
-        private Label label1;
-        //Delegate for cross thread call to close
-        private delegate void CloseDelegate();
+        private static SplashLoading _splashLoading;
 
-        //The type of form to be displayed as the splash screen.
-        private static SplashLoading _splashForm;
-
-        static public void ShowSplashScreen()
+        static public void ExibirSplashLoading()
         {
-            // Make sure it is only launched once.
-
-            if (_splashForm != null)
+            if (_splashLoading != null)
                 return;
-            var thread = new Thread(ShowForm) {IsBackground = true};
+            var thread = new Thread(SplashScreen) { IsBackground = true };
             thread.SetApartmentState(ApartmentState.STA);
             thread.Start();
         }
 
-        static private void ShowForm()
+        static private void SplashScreen()
         {
-            _splashForm = new SplashLoading();
-            Application.Run(_splashForm);
+            _splashLoading = new SplashLoading();
+            Application.Run(_splashLoading);
         }
 
-        static public void CloseForm()
+        static public void FecharSplashLoading()
         {
-            _splashForm.Invoke(new CloseDelegate(CloseFormInternal));
+            if (_splashLoading != null)
+                _splashLoading.Invoke(new DelegateFechar(FecharSplashLoadingInternamente));
         }
 
-        static private void CloseFormInternal()
+        static private void FecharSplashLoadingInternamente()
         {
-            _splashForm.Close();
-            _splashForm = null;
+            _splashLoading.Close();
+            _splashLoading = null;
         }
 
         private void InitializeComponent()
         {
-            this.progressBar1 = new System.Windows.Forms.ProgressBar();
-            this.label1 = new System.Windows.Forms.Label();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(SplashLoading));
+            this._label1 = new System.Windows.Forms.Label();
+            this._pictureBox1 = new System.Windows.Forms.PictureBox();
+            ((System.ComponentModel.ISupportInitialize)(this._pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
-            // progressBar1
+            // _label1
             // 
-            this.progressBar1.Location = new System.Drawing.Point(12, 46);
-            this.progressBar1.Name = "progressBar1";
-            this.progressBar1.Size = new System.Drawing.Size(260, 23);
-            this.progressBar1.TabIndex = 0;
+            this._label1.AutoSize = true;
+            this._label1.Location = new System.Drawing.Point(39, 9);
+            this._label1.Name = "_label1";
+            this._label1.Size = new System.Drawing.Size(132, 13);
+            this._label1.TabIndex = 1;
+            this._label1.Text = "EM PROCESSAMENTO...";
             // 
-            // label1
+            // _pictureBox1
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(75, 19);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(132, 13);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "EM PROCESSAMENTO...";
+            this._pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("_pictureBox1.Image")));
+            this._pictureBox1.Location = new System.Drawing.Point(26, 35);
+            this._pictureBox1.Name = "_pictureBox1";
+            this._pictureBox1.Size = new System.Drawing.Size(158, 23);
+            this._pictureBox1.TabIndex = 2;
+            this._pictureBox1.TabStop = false;
             // 
             // SplashLoading
             // 
-            this.ClientSize = new System.Drawing.Size(284, 96);
-            this.Controls.Add(this.label1);
-            this.Controls.Add(this.progressBar1);
+            this.ClientSize = new System.Drawing.Size(207, 70);
+            this.Controls.Add(this._pictureBox1);
+            this.Controls.Add(this._label1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "SplashLoading";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.TopMost = true;
+            ((System.ComponentModel.ISupportInitialize)(this._pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
