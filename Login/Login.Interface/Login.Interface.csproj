@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{C5066822-60F0-4AEC-9B16-60D85B76C96E}</ProjectGuid>
+    <ProjectGuid>{49C5413D-588A-4999-B161-46C935077CF5}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>Login.Interface</RootNamespace>

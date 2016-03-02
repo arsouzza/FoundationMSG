@@ -3,7 +3,7 @@ using ApplicationInfrastructure;
 using Dominio.Funcacao.Entidades;
 
 
-namespace Login.Controller
+namespace Login.Presenter
 {
     public class LoginPresenter : AbstractPresenter<Interface.ILoginView>
     {
@@ -61,7 +61,7 @@ namespace Login.Controller
         {
             return new Usuario
             {
-                Username = _view.Username, 
+                Username = _view.Username,
                 Password = _view.Password,
                 Ativo = true
             };
