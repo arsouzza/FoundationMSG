@@ -8,6 +8,7 @@ namespace SplashLoading
         public SplashLoading()
         {
             InitializeComponent();
+            this.Icon = new System.Drawing.Icon(@"Icone.ico");
         }
         private Label _label1;
         private PictureBox _pictureBox1;

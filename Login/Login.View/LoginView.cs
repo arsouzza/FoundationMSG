@@ -33,6 +33,12 @@ namespace Login.View
             InitializeComponent();
             _loginPresenter = new LoginPresenter(this);
         }
+        public LoginView(String pIcon)
+        {
+            InitializeComponent();
+            _loginPresenter = new LoginPresenter(this);
+            this.Icon = new Icon(pIcon);
+        }
 
         public LoginPresenter Presenter
         {
@@ -53,6 +59,11 @@ namespace Login.View
         {
             Autenticar();
             Dispose();
+        }
+        private void txtPassword_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (e.KeyChar == (char)Keys.Enter)
+                btnAutenticacao_Click(null, null);
         }
 
         #region Métodos Públicos
@@ -78,5 +89,7 @@ namespace Login.View
         }
 
         #endregion Métodos Públicos
+
+        
     }
 }
