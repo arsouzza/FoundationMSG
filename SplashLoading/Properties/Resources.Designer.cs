@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace SplashLoading.Properties {
+namespace SplashLoaing.Properties {
     using System;
     
     
