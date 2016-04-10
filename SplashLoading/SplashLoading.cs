@@ -5,6 +5,7 @@ namespace SplashLoading
 {
     public class SplashLoading : Form
     {
+
         #region Public Constructors
 
         public SplashLoading()
@@ -72,39 +73,42 @@ namespace SplashLoading
             this._pictureBox1 = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this._pictureBox1)).BeginInit();
             this.SuspendLayout();
-            //
+            // 
             // _label1
-            //
+            // 
             this._label1.AutoSize = true;
             this._label1.Location = new System.Drawing.Point(39, 9);
             this._label1.Name = "_label1";
             this._label1.Size = new System.Drawing.Size(132, 13);
             this._label1.TabIndex = 1;
             this._label1.Text = "EM PROCESSAMENTO...";
-            //
+            // 
             // _pictureBox1
-            //
+            // 
             this._pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("_pictureBox1.Image")));
             this._pictureBox1.Location = new System.Drawing.Point(26, 35);
             this._pictureBox1.Name = "_pictureBox1";
             this._pictureBox1.Size = new System.Drawing.Size(158, 23);
             this._pictureBox1.TabIndex = 2;
             this._pictureBox1.TabStop = false;
-            //
+            // 
             // SplashLoading
-            //
+            // 
             this.ClientSize = new System.Drawing.Size(207, 70);
             this.Controls.Add(this._pictureBox1);
             this.Controls.Add(this._label1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "SplashLoading";
+            this.ShowInTaskbar = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.TopMost = true;
             ((System.ComponentModel.ISupportInitialize)(this._pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
+
         }
 
         #endregion
+
     }
 }
