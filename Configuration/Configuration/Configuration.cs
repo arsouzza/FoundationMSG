@@ -6,12 +6,37 @@ namespace ApplicationConfiguration
 {
     public class Configuration
     {
-        public static String TitleForm
+        #region Public Properties
+
+        public static string ApplicationStarterAssemblyPath
+        {
+            get { return ConfigurationManager.AppSettings["ApplicationStarterAssemblyPath"]; }
+        }
+
+        public static string ClassApplicationStarter
+        {
+            get { return ConfigurationManager.AppSettings["ClassApplicationStarter"]; }
+        }
+
+        public static Image Liv3Logo
         {
             get
             {
-                return ConfigurationManager.AppSettings["TitleForm"];
+                try
+                {
+                    //return new Bitmap(ConfigurationManager.AppSettings["SystemLogo"]);
+                    return new Bitmap(string.Concat(@Environment.CurrentDirectory, @"\Liv3.png"));
+                }
+                catch (ArgumentException)
+                {
+                    return new Bitmap(1, 1);
+                }
             }
+        }
+
+        public static string MethodClassApplicationStarter
+        {
+            get { return ConfigurationManager.AppSettings["MethodClassApplicationStarter"]; }
         }
 
         public static Image SystemLogo
@@ -25,25 +50,19 @@ namespace ApplicationConfiguration
                 }
                 catch (ArgumentException)
                 {
-                    return new Bitmap(1,1);
+                    return new Bitmap(1, 1);
                 }
-                
             }
         }
 
-        public static string ApplicationStarterAssemblyPath
+        public static String TitleForm
         {
-            get { return ConfigurationManager.AppSettings["ApplicationStarterAssemblyPath"]; }
+            get
+            {
+                return ConfigurationManager.AppSettings["TitleForm"];
+            }
         }
 
-        public static string ClassApplicationStarter
-        {
-            get { return ConfigurationManager.AppSettings["ClassApplicationStarter"]; }
-        }
-
-        public static string MethodClassApplicationStarter
-        {
-            get { return ConfigurationManager.AppSettings["MethodClassApplicationStarter"]; }
-        }
+        #endregion
     }
 }

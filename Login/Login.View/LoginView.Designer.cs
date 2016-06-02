@@ -39,16 +39,16 @@
             // 
             // pbSystemLogo
             // 
-            this.pbSystemLogo.Location = new System.Drawing.Point(26, 12);
+            this.pbSystemLogo.Location = new System.Drawing.Point(76, 24);
             this.pbSystemLogo.Name = "pbSystemLogo";
-            this.pbSystemLogo.Size = new System.Drawing.Size(313, 50);
+            this.pbSystemLogo.Size = new System.Drawing.Size(200, 31);
             this.pbSystemLogo.TabIndex = 0;
             this.pbSystemLogo.TabStop = false;
             // 
             // txtUsername
             // 
             this.txtUsername.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.txtUsername.Location = new System.Drawing.Point(119, 82);
+            this.txtUsername.Location = new System.Drawing.Point(101, 78);
             this.txtUsername.Name = "txtUsername";
             this.txtUsername.Size = new System.Drawing.Size(148, 20);
             this.txtUsername.TabIndex = 1;
@@ -56,7 +56,7 @@
             // lbUsuario
             // 
             this.lbUsuario.AutoSize = true;
-            this.lbUsuario.Location = new System.Drawing.Point(56, 85);
+            this.lbUsuario.Location = new System.Drawing.Point(50, 81);
             this.lbUsuario.Name = "lbUsuario";
             this.lbUsuario.Size = new System.Drawing.Size(49, 13);
             this.lbUsuario.TabIndex = 2;
@@ -65,7 +65,7 @@
             // lbSenha
             // 
             this.lbSenha.AutoSize = true;
-            this.lbSenha.Location = new System.Drawing.Point(56, 114);
+            this.lbSenha.Location = new System.Drawing.Point(58, 110);
             this.lbSenha.Name = "lbSenha";
             this.lbSenha.Size = new System.Drawing.Size(41, 13);
             this.lbSenha.TabIndex = 3;
@@ -74,7 +74,7 @@
             // txtPassword
             // 
             this.txtPassword.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.txtPassword.Location = new System.Drawing.Point(119, 111);
+            this.txtPassword.Location = new System.Drawing.Point(101, 107);
             this.txtPassword.Name = "txtPassword";
             this.txtPassword.PasswordChar = '*';
             this.txtPassword.Size = new System.Drawing.Size(148, 20);
@@ -83,7 +83,7 @@
             // 
             // btnAutenticacao
             // 
-            this.btnAutenticacao.Location = new System.Drawing.Point(119, 140);
+            this.btnAutenticacao.Location = new System.Drawing.Point(101, 136);
             this.btnAutenticacao.Name = "btnAutenticacao";
             this.btnAutenticacao.Size = new System.Drawing.Size(148, 23);
             this.btnAutenticacao.TabIndex = 5;
@@ -95,7 +95,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(362, 182);
+            this.ClientSize = new System.Drawing.Size(345, 182);
             this.Controls.Add(this.btnAutenticacao);
             this.Controls.Add(this.txtPassword);
             this.Controls.Add(this.lbSenha);

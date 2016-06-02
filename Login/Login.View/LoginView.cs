@@ -9,24 +9,12 @@ namespace Login.View
     public partial class LoginView : Form, ILoginView
     {
 
-        #region Variáveis
-
         private LoginPresenter _loginPresenter;
-
-        #endregion Variáveis
-
-        #region Eventos
 
         public event Action Autenticar;
 
-        #endregion Eventos
-
-        #region Propriedades
-
         public string Username { get { return txtUsername.Text; } }
         public string Password { get { return txtUsername.Text; } }
-
-        #endregion Propriedades
 
         public LoginView()
         {
@@ -66,8 +54,6 @@ namespace Login.View
                 btnAutenticacao_Click(null, null);
         }
 
-        #region Métodos Públicos
-
         public void CarregarLogo(Image pImage)
         {
             pbSystemLogo.Image = pImage;
@@ -88,8 +74,5 @@ namespace Login.View
             Show();
         }
 
-        #endregion Métodos Públicos
-
-        
     }
 }
