@@ -8,7 +8,6 @@ namespace Login.View
 {
     public partial class LoginView : Form, ILoginView
     {
-
         #region Public Constructors
 
         public LoginView()
@@ -34,7 +33,7 @@ namespace Login.View
 
         #region Public Properties
 
-        public string Password { get { return txtUsername.Text; } }
+        public string Password { get { return txtPassword.Text; } }
 
         public LoginPresenter Presenter
         {
@@ -99,6 +98,5 @@ namespace Login.View
         }
 
         #endregion
-
     }
 }

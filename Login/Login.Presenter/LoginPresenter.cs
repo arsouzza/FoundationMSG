@@ -2,12 +2,11 @@
 using ApplicationInfrastructure;
 using Dominio.Funcacao.Entidades;
 
-
 namespace Login.Presenter
 {
     public class LoginPresenter : AbstractPresenter<Interface.ILoginView>
     {
-        #region Construtores
+        #region Public Constructors
 
         public LoginPresenter(Interface.ILoginView pView)
         {
@@ -16,45 +15,31 @@ namespace Login.Presenter
             ConfigurarTela();
         }
 
-        #endregion Construtores
+        #endregion
 
-        #region Variáveis
-
-        private readonly Interface.ILoginView _view;
-        private Usuario _usuario;
-
-        #endregion Variáveis
-
-        #region Propriedades
+        #region Public Properties
 
         public Usuario Usuario
         {
             get { return _usuario; }
             set { _usuario = value; }
-
         }
 
-        #endregion Propriedades
+        #endregion
 
-        #region Eventos
+        #region Private Fields
 
+        private readonly Interface.ILoginView _view;
+        private Usuario _usuario;
 
-        #endregion Eventos
+        #endregion
 
-        #region Métodos Privates
+        #region Private Methods
 
         private void ConfigurarTela()
         {
             _view.CarregarTituloForm(Configuration.TitleForm);
             _view.CarregarLogo(Configuration.SystemLogo);
-        }
-
-        private void ViewAutenticar()
-        {
-            var usuario = ObterUsuario();
-            if (usuario.Username != "MSG" || usuario.Password != "MSG" || !usuario.Ativo) return;
-
-            _usuario = usuario;
         }
 
         private Usuario ObterUsuario()
@@ -67,6 +52,18 @@ namespace Login.Presenter
             };
         }
 
-        #endregion Métodos Privates
+        private void ViewAutenticar()
+        {
+            var usuario = ObterUsuario();
+            if (usuario.Username != "MSG" || usuario.Password != "MSG" || !usuario.Ativo)
+            {
+                _usuario = null;
+                return;
+            }
+
+            _usuario = usuario;
+        }
+
+        #endregion
     }
 }
